@@ -1,0 +1,26 @@
+# Source files (only ship compiled dist/)
+src/
+tests/
+coverage/
+
+# Configuration files
+tsconfig.json
+jest.config.js
+
+# Development files
+.git/
+.gitignore
+node_modules/
+*.log
+
+# Test and documentation files
+TESTING.md
+TEST_SUMMARY.md
+
+# Keep these
+!dist/
+!README.md
+!QUICKSTART.md
+!LICENSE
+!CHANGELOG.md
+!package.json
